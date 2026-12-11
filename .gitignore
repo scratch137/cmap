@@ -1,6 +1,11 @@
-.gitold/
-CVS/
-Release/
-h
+.settings
+.cproject
+.project
 html/
+Release/
+Release/*o
+Release/*map
+Release/*elf
+Release/htmldata.cpp
+Release/comap26.s19
 *~
